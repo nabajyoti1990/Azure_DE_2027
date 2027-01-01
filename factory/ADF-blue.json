@@ -1,0 +1,16 @@
+{
+	"name": "ADF-blue",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "2ea96e6d-c14d-4e85-8789-0771f4182042",
+		"tenantId": "a526d2ae-8c52-4206-8430-1870ecc92b03"
+	}
+}
